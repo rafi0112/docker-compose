@@ -274,11 +274,11 @@ CREATE TABLE students (
 ```sql
 INSERT INTO students(name)
 VALUES
-('Rafi'),
-('Karim'),
-('Sakib'),
-('Nabil'),
-('Tanvir');
+('st--1'),
+('st--2'),
+('st--3'),
+('st--4'),
+('st--5');
 ```
 
 ---
